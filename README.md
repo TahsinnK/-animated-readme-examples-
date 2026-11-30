@@ -6,7 +6,7 @@ GitHub profil ve proje README dosyaları için animasyonlu başlık, yazı ve ka
 Kullanıcılar için hazırlanan animasyonlu `README` şablonları ve örnekleri
 
 ## Örnek Dosyalar
-- [Animasyonlu Başlık ve Yazı](./ornekler/animasyonlu-baslik-ve-yazi.md)
+- [Animasyonlu Başlık ve Yazı](./ornekler/anımasyonlu-baslik-ve-yazi.md)
 - [Rozetler ve İstatistik Kartları](./ornekler/istatistik-ve-rozetler.md)
 - [Sade ve Alt Dalgalı Düzen](./ornekler/dalga-ve-sade-profil.md)
 
