@@ -5,10 +5,6 @@ GitHub profil ve proje README dosyaları için animasyonlu başlık, yazı ve ka
 
 GDG on Campus ADU **Git-101** için hazırlanan animasyonlu `README` şablonları ve örnekleri[span_0](start_span)[span_0](end_span).
 
-# Animasyonlu README Örnekleri
-
-GDG on Campus ADÜ **Git ve GitHub Atölyesi** için hazırlanan animasyonlu `README` şablonları ve örnekleri[span_0](start_span)[span_0](end_span).
-
 ## Örnek Dosyalar
 - [Animasyonlu Başlık ve Yazı](./ornekler/animasyonlu-baslik-ve-yazi.md)
 - [Rozetler ve İstatistik Kartları](./ornekler/istatistik-ve-rozetler.md)
