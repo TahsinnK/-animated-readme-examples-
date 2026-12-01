@@ -35,7 +35,7 @@ Katılımcılar sıfırdan kod yazmak yerine aşağıdaki örnekleri kopyalayıp
 
 | Şablon | Açıklama | Dosya |
 | :--- | :--- | :--- |
-| **1. Animasyonlu Başlık ve Yazı** | Üst dalga banner (`capsule-render`) ve daktilo yazı animasyonu (`readme-typing-svg`) | [➡️](./ornekler/anımasyonlu-baslik-ve-yazi.md) |
+| **1. Animasyonlu Başlık ve Yazı** | Üst dalga banner (`capsule-render`) ve daktilo yazı animasyonu (`readme-typing-svg`) | [➡️](./ornekler/animasyonlu-baslik-ve-yazi.md) |
 | **2. Rozetler ve İstatistik Kartları** | Teknoloji/sosyal medya rozetleri (`shields.io`) ve GitHub istatistik kartları | [➡️](./ornekler/istatistik-ve-rozetler.md) |
 | **3. Sade ve Alt Dalgalı Düzen** | Minimalist profil yapısı ve alt dalga kapanış tasarımı | [➡️](./ornekler/dalga-ve-sade-profil.md) |
 
