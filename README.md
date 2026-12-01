@@ -70,7 +70,6 @@ Bu şablonlarda kullanılan görsel, animasyon ve rozet servislerinin kaynaklar�
 - **README Typing SVG** (Hareketli daktilo yazısı): [DenverCoder1/readme-typing-svg](https://github.com/denvercoder1/readme-typing-svg)
 - **Shields.io** (Teknoloji ve platform rozetleri): [Shields.io](https://shields.io/) · [badges/shields](https://github.com/badges/shields)
 - **GitHub Readme Stats** (GitHub istatistik kartı): [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
-- **README Typing SVG**: [DenverCoder1/readme-typing-svg](https://github.com/denvercoder1/readme-typing-svg)
 - **Contribution Snake**: [platane/snk](https://github.com/Platane/snk)
 - **HTML & GitHub Flavored Markdown**: [GitHub Markdown Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) · [MDN HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML)
 
