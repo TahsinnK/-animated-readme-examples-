@@ -1,6 +1,6 @@
 # Animasyonlu Başlık ve Yazı Örneği
 
-<!-- 1. ÜST DALGA BAŞLIK: Sadece TEXT_BASLIK, RENK_1 ve RENK_2 kısımlarını değiştir -->
+<!-- 1. ÜST DALGA BAŞLIK: Sadece TAHSIN KAYA, RENK_1 ve RENK_2 kısımlarını değiştir -->
 <p align="center">
   <img
     src="https://capsule-render.vercel.app/api?type=waving&color=0:4285F4,100:34A853&height=160&section=header&text=TAHSIN+KAYA&fontSize=36&fontColor=ffffff"
