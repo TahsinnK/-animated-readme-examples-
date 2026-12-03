@@ -1,23 +1,23 @@
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=170&section=header&text=Animasyonlu%20README%20%C3%96rnekleri&fontSize=34&fontColor=ffffff&animation=fadeIn"
+    src="[https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=170&section=header&text=Animasyonlu%20README%20%C3%96rnekleri&fontSize=34&fontColor=ffffff&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=170&section=header&text=Animasyonlu%20README%20%C3%96rnekleri&fontSize=34&fontColor=ffffff&animation=fadeIn)"
     alt="Animasyonlu README Örnekleri"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4285F4&center=true&vCenter=true&width=640&lines=Kopyala%2C+Duzenle+ve+Profilini+Ozellestir;Hazir+Animasyonlu+README+Sablonlari"
+    src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4285F4&center=true&vCenter=true&width=640&lines=Kopyala%2C+Duzenle+ve+Profilini+Ozellestir;Hazir+Animasyonlu+README+Sablonlari](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=4285F4&center=true&vCenter=true&width=640&lines=Kopyala%2C+Duzenle+ve+Profilini+Ozellestir;Hazir+Animasyonlu+README+Sablonlari)"
     alt="Yazı Animasyonu"
   />
 </p>
 
 <p align="center">
-  <a href="https://github.com/TahsinnK" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-TahsinnK-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <a href="[https://github.com/TahsinnK](https://github.com/TahsinnK)" target="_blank">
+    <img src="[https://img.shields.io/badge/GitHub-TahsinnK-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-TahsinnK-181717?style=for-the-badge&logo=github&logoColor=white)" alt="GitHub" />
   </a>
-  <a href="https://www.linkedin.com/in/tahsin-kaya-01aab52b5" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="[https://www.linkedin.com/in/tahsin-kaya-01aab52b5](https://www.linkedin.com/in/tahsin-kaya-01aab52b5)" target="_blank">
+    <img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)" alt="LinkedIn" />
   </a>
 </p>
 
@@ -62,6 +62,60 @@ Katılımcılar sıfırdan kod yazmak yerine aşağıdaki örnekleri kopyalayıp
 - **Sadelik:** Çok fazla hareketli görsel eklemek sayfanın okunabilirliğini azaltabileceği için 1–2 ana bileşenle dengeli bir düzen kurman önerilir.
 - **Tema Kontrolü:** Eklediğin istatistik kartlarının GitHub'ın hem açık (Light) hem koyu (Dark) temasında düzgün göründüğünü kontrol et.
 
+---
+
+## 🐍 Katkı Yılanı (Contribution Snake) Nasıl Kurulur?
+
+**Katkı Yılanı**, GitHub profilindeki katkı kutucukları üzerinde hareket eden ve açık/koyu (Light/Dark) temaya uyum sağlayan dinamik bir SVG animasyonudur ([platane/snk](https://github.com/Platane/snk)). Kodu `README.md` içine yapıştırmak görseli gösterir ancak **kendi katkı grafiğinden** yılan üretmek için GitHub Actions kurulumu gerekir:
+
+1. **Workflow Dosyası Oluştur:** Kendi reponda `.github/workflows/snake.yml` dosyasını oluştur ve aşağıdaki içeriği ekle (`KULLANICI_ADINIZ` alanını kendi GitHub kullanıcı adınla değiştir):
+
+```yaml
+name: Generate Snake
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Generate github-contribution-grid-snake.svg
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: KULLANICI_ADINIZ
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+
+      - name: Push to output branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: dist
+          publish_branch: output
+          force_orphan: true
+```
+
+2. **Yazma İzni Ver:** GitHub'da repona gir -> **Settings** -> **Actions** -> **General** -> **Workflow permissions** bölümünde **Read and write permissions** seçeneğini işaretleyip **Save** butonuna bas.
+3. **İş Akışını Çalıştır:** **Actions** sekmesinden **Generate Snake** iş akışını seç ve **Run workflow** ile ilk çalıştırmayı başlat. İşlem tamamlandığında `output` branch'i ve SVG dosyaları oluşur.
+4. **Görseli `README.md` İçine Ekle:** Kendi `output` branch'indeki SVG adreslerini kullanarak `<picture>` bloğunu ekle (`KULLANICI_ADINIZ` ve `REPO_ADINIZ` kısımlarını güncelle):
+
+
+<!-- KATKI YILANI ANIMASYONU -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KULLANICI_ADINIZ/REPO_ADINIZ/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/KULLANICI_ADINIZ/REPO_ADINIZ/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/KULLANICI_ADINIZ/REPO_ADINIZ/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+
 ## 📚 Kaynaklar
 
 Bu şablonlarda kullanılan görsel, animasyon ve rozet servislerinin kaynakları:
@@ -77,8 +131,7 @@ Bu şablonlarda kullanılan görsel, animasyon ve rozet servislerinin kaynaklar�
 
 <p align="center">
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=100&section=footer"
+    src="[https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving&color=0:1E3A8A,50:2563EB,100:38BDF8&height=100&section=footer)"
     alt="Alt Dalga Kapanış"
   />
 </p>
-
