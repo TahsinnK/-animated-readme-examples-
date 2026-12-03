@@ -107,9 +107,9 @@ jobs:
           publish_branch: output
           force_orphan: true
 ```
-2. **Yazma İzni Ver:** GitHub'da repona `gir -> Settings -> Actions -> General -> Workflow` permissions bölümünde Read and write permissions seçeneğini işaretleyip Save butonuna bas.
+2. **Yazma İzni Ver:** GitHub'da repona `gir -> Settings -> Actions -> General -> Workflow permissions` bölümünde `Read and write permissions` seçeneğini işaretleyip `Save` butonuna bas.
 
-3. **İş Akışını Çalıştır:** Actions sekmesinden Generate Snake iş akışını seç ve Run workflow ile ilk çalıştırmayı başlat. İşlem tamamlandığında output branch'i ve SVG dosyaları oluşur.
+3. **İş Akışını Çalıştır:** `Actions` sekmesinden `Generate Snake` iş akışını seç ve `Run workflow` ile ilk çalıştırmayı başlat. İşlem tamamlandığında output branch'i ve SVG dosyaları oluşur.
 
 ```yaml
 <p align="center">
