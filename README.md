@@ -42,9 +42,9 @@ Katılımcılar sıfırdan kod yazmak yerine aşağıdaki örnekleri kopyalayıp
 | **6. Açılır / Kapanır Akordeon Bölümü** | Tıklandığında açılan/kapanan bilgi ve not kutusu (`<details>` / `<summary>`) | [➡️](./ornekler/acilir-kapanir-akordeon-bolumu.md) |
 | **7. Kayan Yazı Bandı** | Sayfa içinde yatay kayan duyuru/motto şeridi (`<marquee>`) | [➡️](./ornekler/kayan-yazi-bandi.md) |
 | **8. Bağlantılar Tablosu** | Profil ve sosyal hesap bağlantıları için düzenli tablo yapısı | [➡️](./ornekler/baglantilar-tablosu.md) |
-
+| **8. Örnek Overview README-1** | Github profili için örnek overview | [➡️](./ornekler/templates.md) |
+| **8. Örnek Overview README-2** | Github profili için örnek overview | [➡️](./ornekler/templates-2.md) |
 ---
-
 ## 🚀 Nasıl Kullanılır?
 
 1. **Şablonu Seç ve Kopyala:** Yukarıdaki tablodan beğendiğin örneğe tıkla ve sağ üstteki **Copy raw contents** simgesine basarak içeriği kopyala (veya depoyu `git clone` ile bilgisayarına çek).
@@ -124,6 +124,32 @@ jobs:
 4. **Görseli README.md İçine Ekle:** Kendi output branch'indeki SVG adreslerini kullanarak <picture> bloğunu ekle; bağlantıdaki `TahsinnK` kullanıcı adını ve `-animated-readme-examples-` repo adını kendi bilgilerinle değiştir (kendi profil reponda kullanacaksan repo adı yerine kendi kullanıcı adını yazabilirsin):
 
 ---
+# GitHub Profile README Template
+
+Kendi GitHub profilin için uyarlayabileceğin hazır şablon.
+
+## 📂 Şablon Dosyası
+
+- Hazır şablon kodu-1: [`ornekler/templates.md`](ornekler/templates.md)
+- Hazır şablon kodu-2: [`ornekler/templates-2.md`](ornekler/templates-2.md)
+
+## 🚀 Nasıl Kullanılır?
+
+1. [`ornekler/templates.md`](ornekler/templates.md) veya [`ornekler/templates-2.md`](ornekler/templates-2.md) dosyalarından istediğini aç ve içeriğini kopyala.
+2. Kendi kullanıcı adınla aynı isimde bir GitHub reposu oluştur (`kullaniciadin/kullaniciadin`) ve içine `README.md` olarak yapıştır.
+3. Şablondaki şu alanları kendi bilgilerinle değiştir:
+   - `Tahsin Kaya` → Adın soyadın
+   - `tahsinnk` → GitHub kullanıcı adın
+   - `your-handle` → LinkedIn kullanıcı adın
+   - `you@example.com` → E-posta adresin
+4. **Languages & Tools** kısmından kullanmadığın ikon satırlarını veya görsellerini sil, kullandıklarını bırak.
+
+## 💡 Notlar
+
+- İstatistik ve aktivite görselleri dış servislerden (`gitskins.com`, `streak-stats.demolab.com`) çekilir; yoğunlukta geçici olarak yavaş veya boş görünebilir.
+- Yeni teknoloji ikonları eklemek için [Devicon](https://devicon.dev/) veya [Simple Icons](https://simpleicons.org/) kullanabilirsin.
+
+---
 ## 📚 Kaynaklar
 
 Bu şablonlarda kullanılan görsel, animasyon ve rozet servislerinin kaynakları:
@@ -134,6 +160,7 @@ Bu şablonlarda kullanılan görsel, animasyon ve rozet servislerinin kaynaklar�
 - **GitHub Readme Stats** (GitHub istatistik kartı): [anuraghazra/github-readme-stats](https://github.com/anuraghazra/github-readme-stats)
 - **Contribution Snake**: [platane/snk](https://github.com/Platane/snk)
 - **HTML & GitHub Flavored Markdown**: [GitHub Markdown Docs](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax) · [MDN HTML Reference](https://developer.mozilla.org/en-US/docs/Web/HTML)
+- **GitSkins Creative Dev Template** (Profil README şablonu ve istatistik kartları): [GitSkins](https://www.gitskins.com/readme-generator) · [creative dev template](https://www.gitskins.com/readme-generator?template=community-creative-dev-rt3x) · [@himanshu201031](https://www.gitskins.com/creators/himanshu201031)
 
 
 
